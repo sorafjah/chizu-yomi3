@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>地図の読みとり3</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="町の地図・案内板・道順・地図記号・公園の案内図を読みとる練習アプリ。地図も問題も毎回変わり、答えたあとは地図が動いて見かたを教えてくれます。">
+<meta name="theme-color" content="#0b5563">
+<meta property="og:type" content="website"><meta property="og:title" content="地図の読みとり3"><meta property="og:description" content="バス・案内板・道順・電車・公園。5種類の地図を読みとる練習アプリ。">
+<meta property="og:url" content="https://sorafjah.github.io/chizu-yomi3/"><meta property="og:image" content="https://sorafjah.github.io/chizu-yomi3/ogp.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5563'/%3E%3Cpath d='M5 8l7-3 8 3 7-3v19l-7 3-8-3-7 3z' fill='%23fff'/%3E%3Cpath d='M12 5v19M20 8v19' stroke='%230b5563' stroke-width='1.500'/%3E%3Cpath d='M8 20l5-7 5 4 6-8' stroke='%23e8590c' stroke-width='2.500' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="start" class="screen"></div>
+<div id="play" class="screen"><div class="bar"></div><div class="stage"><div class="left"><div id="mapWrap"><div id="mapHost"></div></div><div class="tools"></div></div><div id="panel" class="scroll"></div></div></div>
+<div id="result" class="screen"></div>
+<div id="print" class="screen"></div>
+<div id="modal"></div><div id="toast" role="status"></div><div id="mm"></div>
+<script src="js/text.js"></script><script src="js/geo.js"></script><script src="js/layouts.js"></script><script src="js/town.js"></script><script src="js/render.js"></script><script src="js/quiz.js"></script><script src="js/park.js"></script><script src="js/overlay.js"></script><script src="js/voice.js"></script><script src="js/lessons.js"></script><script src="js/print.js"></script><script src="js/app.js"></script>
+</body>
+</html>
