@@ -110,3 +110,5 @@ h1{font-size:clamp(26px,4.200vw,42px);line-height:1.6;color:var(--pri)}h1 b{colo
 #mapWrap.zoom{overflow:auto;display:block;-webkit-overflow-scrolling:touch}#mapWrap.zoom #mapHost{width:820px;height:auto}#mapWrap.zoom #mapHost>svg{height:auto}
 .ptop button{white-space:nowrap}
 .tb,.ib{white-space:nowrap}#panel .fb,#panel .ex{scroll-margin:10px 0 96px}
+@media (orientation:portrait) and (max-width:500px){.top h1{font-size:20px;white-space:nowrap}.top{gap:8px}.tr{gap:6px}.top .ib{padding:0 6px}}
+@media (orientation:landscape) and (max-height:500px){.card small{display:none}}
